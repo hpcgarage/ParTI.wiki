@@ -22,3 +22,7 @@ Jimeng. Temporal phenotyping of medically complex children via PARAFAC2 tensor f
 **Software products.**
 - ParTI! -- https://parti-project.org
 - SUSTAIN -- https://github.com/kperros/SUSTain
+
+**Dissertations.**
+- Ioakeim Perros. _Knowledge Discovery from Multidimensional Health Data: Methods and Applications_. Ph.D. Dissertation, Georgia Institute of Technology (2019).
+- Jiajia Li. _Scalable tensor decompositions in high-performance computing environments._ Ph.D. Dissertation, Georgia Institute of Technology (2018).
