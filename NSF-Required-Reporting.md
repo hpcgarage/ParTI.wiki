@@ -11,4 +11,14 @@ For information about the duration and award amount, please refer to the [award 
 - Ioakeim Perros, Fei Wang, Ping Zhang, Peter Walker, Richard W. Vuduc, Jyotishman Pathak, Jimeng Sun. "Polyadic Regression and its Application to Chemogenomics," SDM, 2017, p. 72. [NSF-PAR](https://par.nsf.gov/biblio/10026430-polyadic-regression-its-application-chemogenomics)
 - Jiajia Li, Jee Choi, Ioakeim Perros, Jimeng Sun, Richard W. Vuduc. "Model-Driven Sparse CP Decomposition for Higher-Order Tensors," IPDPS, 2017, p. 1048. doi:[10.1109/IPDPS.2017.80](https://doi.org/10.1109/IPDPS.2017.80)
 - Ardavan Afshar and Joyce Ho and Bistra Dilkina and Ioakeim Perros and Elias Khalil and Li Xiong and Vaidy Sunderam. "CP-ORTHO: An orthogonal tensor factorization framework for spatio-temporal data," Proceedings of the International Conference on Advances in Geographic Information Systems (SIGSPATIAL), 2017. doi:[10.1145/3139958.3140047](https://doi.org/10.1145/3139958.3140047)
+- Ioakeim Perros, Evangelos E. Papalexakis, Haesun Park, Richard Vuduc, Xiaowei Yan, Christopher deFilippi, Walter F. Stewart, Jimeng Sun (2018). SUSTain: Scalable Unsupervised Scoring for Tensors and its Application to Phenotyping. Proceedings of the SIGKDD Conference on Knowledge Discovery and Data Mining (KDD). doi:[10.1145/3219819.3219999](https://doi.org/10.1145/3219819.3219999)
+- Jiajia Li, Jimeng Sun, Richard Vuduc. HiCOO: Hierarchical storage of sparse tensors. Proceedings of the ACM/IEEE International Conference for High-Performance Computing, Networking, Storage, and Analysis (``Supercomputing'' or SC), November 2018. doi:[10.1109/SC.2018.00022](https://doi.org/10.1109/SC.2018.00022). **Winner, Best Student Paper**
+- Li, Jiajia; Uçar, Bora; Çatalyürek, Ümit; Sun, Jimeng; Vuduc, Richard. Efficient and effective sparse tensor reordering. ICS '19: Proceedings of the ACM International Conference on Supercomputing (ICS), June 2019. doi:[10.1145/3330345.3330366](https://doi.org/10.1145/3330345.3330366)
+- Yuchen Ma, Jiajia Li, Chenggang Yang, Jimeng Sun, Richard Vuduc. Optimizing sparse tensor
+times matrix on GPUs. J. Parallel and Distributed Computing (JPDC), **129**:99--109, July 2019. doi:[10.1016/j.jpdc.2018.07.018](https://doi.org/10.1016/j.jpdc.2018.07.018)
+- Perros, Ioakeim Perros; Papalexakis, Evangelos E.; Vuduc, Richard W.; Eliza Searles, Elizabeth; Sun,
+Jimeng. Temporal phenotyping of medically complex children via PARAFAC2 tensor factorization. Journal of Biomedical Informatics, 2019. doi:[10.1016/j.jbi.2019.103125](https://doi.org/10.1016/j.jbi.2019.103125)
 
+**Software products.**
+- ParTI! -- https://parti-project.org
+- SUSTAIN -- https://github.com/kperros/SUSTain
