@@ -20,7 +20,7 @@ times matrix on GPUs. J. Parallel and Distributed Computing (JPDC), **129**:99--
 Jimeng. Temporal phenotyping of medically complex children via PARAFAC2 tensor factorization. Journal of Biomedical Informatics, 2019. doi:[10.1016/j.jbi.2019.103125](https://doi.org/10.1016/j.jbi.2019.103125)
 
 **Software products.**
-- ParTI! -- https://parti-project.org
+- ParTI! -- http://parti-project.org
 - SUSTAIN -- https://github.com/kperros/SUSTain
 
 **Datasets.**
