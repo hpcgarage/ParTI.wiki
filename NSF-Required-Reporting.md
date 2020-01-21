@@ -26,3 +26,6 @@ Jimeng. Temporal phenotyping of medically complex children via PARAFAC2 tensor f
 **Dissertations.**
 - Ioakeim Perros. _Knowledge Discovery from Multidimensional Health Data: Methods and Applications_. Ph.D. Dissertation, Georgia Institute of Technology (2019).
 - Jiajia Li. _Scalable tensor decompositions in high-performance computing environments._ Ph.D. Dissertation, Georgia Institute of Technology (2018).
+
+**Tutorials.**
+- Xiao, Cao; Sun, Jimeng (2019). Tutorial: Data Mining Methods for Drug Discovery and Development. KDD '19: Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. doi:[10.1145/3292500.3332273](https://doi.org/10.1145/3292500.3332273)
